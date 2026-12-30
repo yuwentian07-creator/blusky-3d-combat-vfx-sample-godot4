@@ -1,9 +1,12 @@
 # Hydro Blink — 3D Water Ring Slash VFX Sample (Godot 4 Forward+)
 
+![BluSky 3D Combat VFX Live Browser Workbench — Click Any VFX Layer to Recolor](./preview_workbench.gif)
+
 A lightweight, rig-decoupled single-skill 3D combat VFX sample (`Sub01_SingleRingSlash`) for **Godot 4.3+ / 4.7 Forward+ (Vulkan)** — pure GDScript & native `.gdshader` with zero C# or external addon dependencies, plus a real 48kHz CC0 foley WAV clip.
 
-> **Try all 11 full combat VFX ultimates live in your browser (100% local WebGL2, drop in your own `.glb` character, click any VFX layer to recolor separately):**
-> **https://blusky-studio.pages.dev/playground/**
+> **Try all 11 full combat VFX ultimates LIVE in your browser (100% local WebGL2, drop in your own `.glb` character, click any glowing VFX layer to recolor separately, split modular sub-moves):**
+> - **Free 3D Browser Workbench:** https://blusky-studio.pages.dev/playground/
+> - **Watch Full 11-Pack 1080p60 Showcase (UE5.8 / Unity 6 / Godot 4.7):** https://www.youtube.com/watch?v=1H2hkwlHteU
 
 ## Quick Start (30 Seconds)
 
