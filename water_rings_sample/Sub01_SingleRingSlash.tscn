@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://water_rings_sample/single_ring_slash.gd" id="1"]
+
+[node name="Sub01_SingleRingSlash" type="Node3D"]
+script = ExtResource("1")
